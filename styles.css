@@ -390,13 +390,14 @@ button, input {
   letter-spacing: 0.01em;
 }
 
-.result-box.is-empty .result-line__value {
-  opacity: 0.55;
+.result-line.result-line--day {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(8, 66, 152, 0.16);
 }
 
-.result-box.is-empty .result-line__currency,
-.result-box.is-empty .result-line__unit {
-  display: none;
+.result-box.is-empty .result-line__value {
+  opacity: 0.55;
 }
 
 /* --------------------------------------------------------------------------
@@ -482,16 +483,6 @@ button, input {
 .site-footer strong {
   font-weight: 700;
   color: #51677f;
-}
-
-.noscript-note {
-  margin: 0;
-  padding: 14px 24px;
-  text-align: center;
-  font-size: 0.9rem;
-  color: #9a3412;
-  background: #fff7ed;
-  border-top: 1px solid #fed7aa;
 }
 
 /* --------------------------------------------------------------------------
@@ -614,7 +605,6 @@ button, input {
 
   .topbar,
   .site-footer,
-  .noscript-note,
   .eyebrow {
     display: none !important;
   }
@@ -632,15 +622,39 @@ button, input {
   }
 
   .sheet__head {
-    margin-bottom: 18px;
+    margin-bottom: 14px;
+  }
+
+  .field {
+    margin-bottom: 12px;
+  }
+
+  .field input {
+    height: 40px;
   }
 
   .actions {
-    margin: 18px 0 22px;
+    margin: 14px 0 16px;
+  }
+
+  .result-box {
+    padding: 14px 20px;
   }
 
   .btn-calculate {
     box-shadow: none;
+  }
+
+  .table-section {
+    margin-top: 18px;
+  }
+
+  .calc-table thead th {
+    padding: 8px 12px;
+  }
+
+  .calc-table tbody td {
+    padding: 9px 12px;
   }
 
   .table-wrap {
